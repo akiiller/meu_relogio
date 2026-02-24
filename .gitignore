@@ -1,0 +1,26 @@
+# Dependências (O "motor" que o npm install baixa)
+node_modules/
+jspm_packages/
+
+# Logs de erro do NPM
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Arquivos do Sistema Operacional (Linux/macOS/Windows)
+.DS_Store
+Thumbs.db
+.directory
+
+# Build e Distribuição (Arquivos gerados quando você empacota o app)
+dist/
+out/
+release/
+
+# Variáveis de ambiente (Segredos e chaves de API)
+.env
+.env.local
+
+# Cache do Electron e do Navegador
+.eslintcache
+.cache/
